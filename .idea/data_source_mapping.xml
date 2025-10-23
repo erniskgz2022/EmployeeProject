@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="mock:///EmployeeDaoServiceImpl.java" value="80054f9d-2c8f-484f-aeab-3a0a55c35fda" />
+    <file url="file://$PROJECT_DIR$/src/main/java/java19/dao/Impl/EmployeeDaoServiceImpl.java" value="80054f9d-2c8f-484f-aeab-3a0a55c35fda" />
+  </component>
+</project>
